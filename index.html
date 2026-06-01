@@ -1,0 +1,1157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sofia Reyes — Leadership Coach & Business Strategist</title>
+  <meta name="description" content="Sofia Reyes helps senior leaders and founders build high-performance teams, make better decisions under pressure, and grow businesses that last." />
+  <meta name="author" content="Sofia Reyes" />
+  <meta name="keywords" content="Sofia Reyes, leadership coach, executive coach, business strategist, El Salvador, Latin America" />
+  <link rel="canonical" href="https://sofiareyes.com/" />
+  <link rel="alternate" hreflang="en" href="https://sofiareyes.com/" />
+  <link rel="alternate" hreflang="es" href="https://sofiareyes.com/es/" />
+  <link rel="alternate" hreflang="x-default" href="https://sofiareyes.com/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://sofiareyes.com/" />
+  <meta property="og:title" content="Sofia Reyes — Leadership Coach & Business Strategist" />
+  <meta property="og:description" content="Sofia Reyes helps senior leaders and founders build high-performance teams, make better decisions under pressure, and grow businesses that last." />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="es_SV" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Sofia Reyes — Leadership Coach & Business Strategist" />
+  <meta name="twitter:description" content="Sofia Reyes helps senior leaders and founders build high-performance teams, make better decisions under pressure, and grow businesses that last." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Schema.org Person -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Sofia Reyes",
+    "jobTitle": "Leadership Coach & Business Strategist",
+    "url": "https://sofiareyes.com",
+    "email": "sofia@sofiareyes.com",
+    "knowsAbout": ["Leadership Coaching", "Executive Development", "Business Strategy", "Team Performance", "Organizational Change"],
+    "sameAs": [
+      "https://www.linkedin.com/in/sofiareyes",
+      "https://x.com/sofiareyescoach",
+      "https://www.instagram.com/sofiareyescoach"
+    ]
+  }
+  </script>
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --ink: #1a1a2e;
+      --ink-light: #4a4a6a;
+      --cream: #faf9f6;
+      --sand: #f0ece3;
+      --accent: #c8864a;
+      --accent-light: #e8b07a;
+      --accent-pale: #fdf3ea;
+      --white: #ffffff;
+      --radius: 12px;
+      --shadow-sm: 0 2px 12px rgba(26,26,46,0.07);
+      --shadow-md: 0 8px 32px rgba(26,26,46,0.1);
+      --shadow-lg: 0 20px 60px rgba(26,26,46,0.13);
+      --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--cream);
+      color: var(--ink);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* NAV */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(250, 249, 246, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(200, 134, 74, 0.12);
+      transition: box-shadow var(--transition);
+    }
+
+    .nav-logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--ink);
+      text-decoration: none;
+      letter-spacing: -0.02em;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 36px;
+      list-style: none;
+      align-items: center;
+    }
+
+    .nav-links a {
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: var(--ink-light);
+      text-decoration: none;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      transition: color var(--transition);
+    }
+
+    .nav-links a:hover { color: var(--accent); }
+
+    .nav-cta {
+      background: var(--accent) !important;
+      color: var(--white) !important;
+      padding: 10px 22px;
+      border-radius: 50px;
+      font-weight: 600 !important;
+      text-transform: none !important;
+      letter-spacing: 0 !important;
+    }
+
+    .nav-cta:hover { background: var(--ink) !important; color: var(--white) !important; }
+
+    .lang-switch {
+      font-size: 0.8rem;
+      color: var(--ink-light);
+      text-decoration: none;
+      border: 1px solid currentColor;
+      padding: 4px 12px;
+      border-radius: 50px;
+      transition: var(--transition);
+      text-transform: none !important;
+      letter-spacing: 0 !important;
+    }
+
+    .lang-switch:hover { color: var(--accent); border-color: var(--accent); }
+
+    /* HERO */
+    #hero {
+      min-height: 100vh;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      padding-top: 80px;
+    }
+
+    .hero-left {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 80px 60px 80px 80px;
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 24px;
+    }
+
+    .hero-eyebrow::before {
+      content: '';
+      display: block;
+      width: 32px;
+      height: 2px;
+      background: var(--accent);
+    }
+
+    .hero-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.8rem, 5vw, 4.2rem);
+      font-weight: 700;
+      line-height: 1.1;
+      letter-spacing: -0.03em;
+      color: var(--ink);
+      margin-bottom: 28px;
+    }
+
+    .hero-title em {
+      font-style: italic;
+      color: var(--accent);
+    }
+
+    .hero-subtitle {
+      font-size: 1.15rem;
+      color: var(--ink-light);
+      max-width: 440px;
+      line-height: 1.75;
+      margin-bottom: 48px;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--accent);
+      color: var(--white);
+      padding: 16px 32px;
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-decoration: none;
+      transition: var(--transition);
+      box-shadow: 0 4px 20px rgba(200, 134, 74, 0.35);
+    }
+
+    .btn-primary:hover {
+      background: var(--ink);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 30px rgba(26, 26, 46, 0.2);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      background: transparent;
+      color: var(--ink);
+      padding: 16px 32px;
+      border-radius: 50px;
+      font-weight: 500;
+      font-size: 0.95rem;
+      text-decoration: none;
+      border: 1.5px solid rgba(26,26,46,0.2);
+      transition: var(--transition);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      transform: translateY(-2px);
+    }
+
+    .hero-stats {
+      display: flex;
+      gap: 40px;
+      margin-top: 64px;
+      padding-top: 40px;
+      border-top: 1px solid rgba(26,26,46,0.1);
+    }
+
+    .stat-number {
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--accent);
+      line-height: 1;
+    }
+
+    .stat-label {
+      font-size: 0.78rem;
+      color: var(--ink-light);
+      margin-top: 4px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .hero-right {
+      background: var(--sand);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 28px;
+      padding: 80px 60px;
+    }
+
+    .portrait-placeholder {
+      width: 280px;
+      height: 340px;
+      background: linear-gradient(145deg, #e8ddd0 0%, #d4c4b0 100%);
+      border-radius: 140px 140px 80px 80px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .portrait-placeholder svg {
+      width: 100px;
+      height: 100px;
+      opacity: 0.3;
+    }
+
+    .portrait-tag {
+      position: absolute;
+      bottom: -20px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 10px 20px;
+      box-shadow: var(--shadow-md);
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--ink);
+      white-space: nowrap;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .portrait-tag::before {
+      content: '';
+      display: block;
+      width: 8px; height: 8px;
+      background: #4CAF50;
+      border-radius: 50%;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(76,175,80,0.4); }
+      50% { box-shadow: 0 0 0 6px rgba(76,175,80,0); }
+    }
+
+    .hero-badge {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 16px 22px;
+      box-shadow: var(--shadow-sm);
+      font-size: 0.85rem;
+      color: var(--ink);
+      font-weight: 500;
+      margin-top: 12px;
+    }
+
+    .badge-icon { font-size: 1.5rem; }
+
+    /* SECTION SHARED */
+    section { padding: 100px 40px; }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .section-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 16px;
+    }
+
+    .section-label::before {
+      content: '';
+      display: block;
+      width: 24px; height: 2px;
+      background: var(--accent);
+    }
+
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2rem, 3.5vw, 2.8rem);
+      font-weight: 700;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      margin-bottom: 24px;
+    }
+
+    /* ABOUT */
+    #about { background: var(--white); }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: center;
+    }
+
+    .about-text p {
+      color: var(--ink-light);
+      margin-bottom: 20px;
+      font-size: 1.05rem;
+    }
+
+    .about-highlights {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .highlight-card {
+      background: var(--cream);
+      border-radius: var(--radius);
+      padding: 28px;
+      border-left: 3px solid var(--accent);
+      transition: var(--transition);
+    }
+
+    .highlight-card:hover {
+      transform: translateX(6px);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .highlight-icon { font-size: 1.6rem; margin-bottom: 10px; }
+    .highlight-title { font-weight: 700; font-size: 1rem; color: var(--ink); margin-bottom: 6px; }
+    .highlight-desc { font-size: 0.9rem; color: var(--ink-light); line-height: 1.6; }
+
+    /* SERVICES */
+    #services { background: var(--cream); }
+
+    .services-header {
+      text-align: center;
+      max-width: 600px;
+      margin: 0 auto 64px;
+    }
+
+    .services-header p { color: var(--ink-light); font-size: 1.05rem; }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+
+    .service-card {
+      background: var(--white);
+      border-radius: 20px;
+      padding: 40px 32px;
+      transition: var(--transition);
+      border: 1px solid rgba(26,26,46,0.06);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .service-card::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 3px;
+      background: var(--accent);
+      transform: scaleX(0);
+      transition: var(--transition);
+      transform-origin: left;
+    }
+
+    .service-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .service-card:hover::after { transform: scaleX(1); }
+
+    .service-number {
+      font-family: 'Playfair Display', serif;
+      font-size: 3.5rem;
+      font-weight: 700;
+      color: var(--accent-pale);
+      line-height: 1;
+      margin-bottom: 16px;
+      letter-spacing: -0.04em;
+    }
+
+    .service-title { font-weight: 700; font-size: 1.15rem; color: var(--ink); margin-bottom: 14px; }
+    .service-desc { font-size: 0.92rem; color: var(--ink-light); line-height: 1.7; }
+
+    /* TESTIMONIALS */
+    #testimonials { background: var(--ink); color: var(--cream); }
+    #testimonials .section-label { color: var(--accent-light); }
+    #testimonials .section-label::before { background: var(--accent-light); }
+    #testimonials .section-title { color: var(--cream); }
+
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+      margin-top: 56px;
+    }
+
+    .testimonial-card {
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 20px;
+      padding: 36px 32px;
+      transition: var(--transition);
+    }
+
+    .testimonial-card:hover {
+      background: rgba(255,255,255,0.1);
+      transform: translateY(-4px);
+    }
+
+    .quote-mark {
+      font-family: 'Playfair Display', serif;
+      font-size: 4rem;
+      line-height: 0.5;
+      color: var(--accent-light);
+      margin-bottom: 20px;
+      display: block;
+      opacity: 0.5;
+    }
+
+    .testimonial-text {
+      font-size: 0.97rem;
+      line-height: 1.8;
+      color: rgba(250,249,246,0.82);
+      font-style: italic;
+      margin-bottom: 28px;
+    }
+
+    .testimonial-author { display: flex; align-items: center; gap: 14px; }
+
+    .author-avatar {
+      width: 44px; height: 44px;
+      background: rgba(200, 134, 74, 0.25);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Playfair Display', serif;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--accent-light);
+      flex-shrink: 0;
+    }
+
+    .author-name { font-weight: 600; font-size: 0.9rem; color: var(--cream); }
+    .author-title { font-size: 0.78rem; color: rgba(250,249,246,0.5); margin-top: 2px; }
+
+    /* WORK */
+    #work { background: var(--white); }
+
+    .work-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 28px;
+      margin-top: 56px;
+    }
+
+    .work-card {
+      background: var(--cream);
+      border-radius: 20px;
+      overflow: hidden;
+      border: 1px solid rgba(26,26,46,0.07);
+      transition: var(--transition);
+    }
+
+    .work-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .work-card-visual {
+      height: 160px;
+      background: linear-gradient(135deg, var(--sand) 0%, #ddd0bc 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 3.5rem;
+    }
+
+    .work-card-body { padding: 28px 28px 32px; }
+
+    .work-tag {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-pale);
+      padding: 4px 12px;
+      border-radius: 50px;
+      margin-bottom: 14px;
+    }
+
+    .work-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 10px;
+      line-height: 1.3;
+    }
+
+    .work-desc { font-size: 0.9rem; color: var(--ink-light); line-height: 1.7; }
+
+    /* PRESS */
+    #press { background: var(--sand); padding: 60px 40px; }
+
+    .press-label {
+      text-align: center;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--ink-light);
+      margin-bottom: 36px;
+    }
+
+    .press-logos {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 48px;
+      flex-wrap: wrap;
+    }
+
+    .press-logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--ink);
+      opacity: 0.4;
+      letter-spacing: -0.02em;
+      transition: var(--transition);
+      cursor: default;
+      user-select: none;
+    }
+
+    .press-logo:hover { opacity: 0.9; }
+
+    /* CONTACT */
+    #contact { background: var(--cream); }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: start;
+    }
+
+    .contact-intro p { color: var(--ink-light); font-size: 1.05rem; margin-bottom: 16px; line-height: 1.75; }
+
+    .contact-links {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-top: 36px;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      text-decoration: none;
+      color: var(--ink);
+      padding: 18px 24px;
+      background: var(--white);
+      border-radius: var(--radius);
+      border: 1px solid rgba(26,26,46,0.08);
+      transition: var(--transition);
+      font-weight: 500;
+      font-size: 0.95rem;
+    }
+
+    .contact-item:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      transform: translateX(6px);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .contact-icon { font-size: 1.3rem; flex-shrink: 0; }
+
+    .social-links { display: flex; gap: 12px; margin-top: 28px; }
+
+    .social-link {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 44px; height: 44px;
+      background: var(--white);
+      border: 1px solid rgba(26,26,46,0.12);
+      border-radius: 50%;
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 700;
+      transition: var(--transition);
+      color: var(--ink-light);
+    }
+
+    .social-link:hover {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--white);
+      transform: translateY(-3px);
+    }
+
+    .contact-cta-box {
+      background: var(--ink);
+      border-radius: 24px;
+      padding: 48px 40px;
+      color: var(--cream);
+    }
+
+    .contact-cta-box h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.7rem;
+      line-height: 1.3;
+      margin-bottom: 16px;
+    }
+
+    .contact-cta-box p { color: rgba(250,249,246,0.65); font-size: 0.95rem; margin-bottom: 32px; line-height: 1.75; }
+
+    .btn-accent {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--accent);
+      color: var(--white);
+      padding: 15px 30px;
+      border-radius: 50px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: var(--transition);
+      font-size: 0.95rem;
+    }
+
+    .btn-accent:hover { background: var(--accent-light); transform: translateY(-2px); }
+
+    /* FOOTER */
+    footer {
+      background: var(--ink);
+      color: rgba(250,249,246,0.45);
+      padding: 36px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      border-top: 1px solid rgba(255,255,255,0.06);
+    }
+
+    .footer-logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--cream);
+    }
+
+    .footer-links { display: flex; gap: 24px; list-style: none; }
+
+    .footer-links a {
+      font-size: 0.82rem;
+      color: rgba(250,249,246,0.45);
+      text-decoration: none;
+      transition: var(--transition);
+    }
+
+    .footer-links a:hover { color: var(--cream); }
+
+    .footer-credit { font-size: 0.78rem; }
+    .footer-credit a { color: var(--accent-light); text-decoration: none; }
+
+    /* SCROLL REVEAL */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    .reveal-delay-1 { transition-delay: 0.12s; }
+    .reveal-delay-2 { transition-delay: 0.24s; }
+    .reveal-delay-3 { transition-delay: 0.36s; }
+
+    /* MOBILE */
+    @media (max-width: 900px) {
+      nav { padding: 16px 24px; }
+      .nav-links { display: none; }
+
+      #hero { grid-template-columns: 1fr; }
+      .hero-left { padding: 60px 24px 40px; }
+      .hero-right { min-height: 380px; padding: 48px 24px; }
+
+      section { padding: 70px 24px; }
+      #press { padding: 50px 24px; }
+
+      .about-grid, .contact-grid { grid-template-columns: 1fr; gap: 48px; }
+      .services-grid, .testimonials-grid { grid-template-columns: 1fr; }
+      .work-grid { grid-template-columns: 1fr; }
+
+      .hero-stats { gap: 24px; }
+      footer { flex-direction: column; text-align: center; }
+      .footer-links { justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="/" class="nav-logo">Sofia Reyes</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#work">Work</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="es.html" class="lang-switch">ES</a></li>
+    <li><a href="#contact" class="nav-cta">Book a call</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-left">
+    <span class="hero-eyebrow">Leadership Coach</span>
+    <h1 class="hero-title">
+      You lead people.<br>
+      I help you <em>lead them well.</em>
+    </h1>
+    <p class="hero-subtitle">
+      Sofia Reyes works with senior leaders and founders across Latin America to build
+      high-performance teams, make better decisions under pressure, and grow
+      businesses that last.
+    </p>
+    <div class="hero-actions">
+      <a href="https://wa.me/50312345678" class="btn-primary">Book a free call</a>
+      <a href="#about" class="btn-secondary">Learn more</a>
+    </div>
+    <div class="hero-stats">
+      <div>
+        <div class="stat-number">200+</div>
+        <div class="stat-label">Leaders coached</div>
+      </div>
+      <div>
+        <div class="stat-number">12</div>
+        <div class="stat-label">Years experience</div>
+      </div>
+      <div>
+        <div class="stat-number">8</div>
+        <div class="stat-label">Countries</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div class="portrait-placeholder">
+      <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="40" cy="30" r="18" fill="#9a7a5a"/>
+        <path d="M8 76c0-17.7 14.3-32 32-32s32 14.3 32 32" fill="#9a7a5a"/>
+      </svg>
+      <div class="portrait-tag">Available for new clients</div>
+    </div>
+    <div class="hero-badge">
+      <span class="badge-icon">🎤</span>
+      <div>
+        <div style="font-size:0.82rem;font-weight:700;color:var(--ink)">TEDx Speaker</div>
+        <div style="font-size:0.75rem;color:var(--ink-light)">San Salvador, 2023</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <span class="section-label">About Sofia</span>
+        <h2 class="section-title">Clarity for the leader who has to figure it out alone</h2>
+        <p>
+          Before I became a coach, I spent a decade inside organizations, watching smart,
+          well-intentioned leaders make the same painful mistakes. Not because they lacked
+          intelligence, but because no one had ever taught them how to lead when the stakes
+          are real and the room is watching.
+        </p>
+        <p>
+          I started coaching in 2012 after completing my certification at Columbia University,
+          and since then I have worked with founders, vice presidents, and directors across
+          El Salvador, Guatemala, Mexico, and Colombia. My clients tend to be people who are
+          already good at what they do and want to become exceptional.
+        </p>
+        <p>
+          My approach is direct and practical. I am not here to validate you. I am here to
+          help you see what you cannot see on your own, decide faster, and lead in a way
+          that makes the people around you better too.
+        </p>
+        <a href="#contact" class="btn-primary" style="margin-top:28px;">Work with me</a>
+      </div>
+      <div class="about-highlights reveal reveal-delay-2">
+        <div class="highlight-card">
+          <div class="highlight-icon">🎓</div>
+          <div class="highlight-title">Columbia University</div>
+          <div class="highlight-desc">Executive Coaching certification, with a background in organizational psychology and 12 years of applied practice.</div>
+        </div>
+        <div class="highlight-card">
+          <div class="highlight-icon">🌎</div>
+          <div class="highlight-title">Regional reach</div>
+          <div class="highlight-desc">Active clients in El Salvador, Guatemala, Mexico, Colombia, Costa Rica, and the United States. Sessions in English and Spanish.</div>
+        </div>
+        <div class="highlight-card">
+          <div class="highlight-icon">📕</div>
+          <div class="highlight-title">"Lead From Here" — 2021</div>
+          <div class="highlight-desc">A practical guide to leading through uncertainty, now in its second edition and used by three business schools in Central America.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="container">
+    <div class="services-header reveal">
+      <span class="section-label">How I work</span>
+      <h2 class="section-title">Three ways we can work together</h2>
+      <p>Each engagement is tailored to you, but most clients fit one of these three formats.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="service-number">01</div>
+        <div class="service-title">1:1 Executive Coaching</div>
+        <div class="service-desc">
+          A 6-month engagement with biweekly sessions. We identify the specific behaviors
+          and blind spots limiting your leadership, then build new ones. Includes WhatsApp
+          support between sessions and a personalized development plan.
+        </div>
+      </div>
+      <div class="service-card reveal reveal-delay-1">
+        <div class="service-number">02</div>
+        <div class="service-title">Team Alignment Intensives</div>
+        <div class="service-desc">
+          A 2-day offsite or facilitated workshop series for leadership teams that are stuck,
+          misaligned, or navigating a major transition. I surface what the team cannot say
+          out loud and build a shared path forward.
+        </div>
+      </div>
+      <div class="service-card reveal reveal-delay-2">
+        <div class="service-number">03</div>
+        <div class="service-title">Keynotes & Talks</div>
+        <div class="service-desc">
+          I speak on leadership, decision-making under pressure, and building teams that can
+          handle what comes next. Available for conferences, corporate events, and university
+          programs in English and Spanish.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="container">
+    <div style="text-align:center;max-width:560px;margin:0 auto" class="reveal">
+      <span class="section-label">What clients say</span>
+      <h2 class="section-title">The words of people who did the work</h2>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card reveal">
+        <span class="quote-mark">"</span>
+        <p class="testimonial-text">
+          Before working with Sofia I was the bottleneck in my own company and I knew it.
+          Six months later my team runs the business and I spend my time on the things only
+          I can do. She changed how I think about my role.
+        </p>
+        <div class="testimonial-author">
+          <div class="author-avatar">MV</div>
+          <div>
+            <div class="author-name">Marcela Vargas</div>
+            <div class="author-title">CEO, Grupo Vargas — Guatemala</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal reveal-delay-1">
+        <span class="quote-mark">"</span>
+        <p class="testimonial-text">
+          Sofia has a rare gift: she asks the one question you have been avoiding for months.
+          She is sharp, warm, and completely honest. I recommend her to every senior leader I know.
+        </p>
+        <div class="testimonial-author">
+          <div class="author-avatar">RL</div>
+          <div>
+            <div class="author-name">Ricardo Lazo</div>
+            <div class="author-title">VP Operations, Banco Cuscatlan — El Salvador</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal reveal-delay-2">
+        <span class="quote-mark">"</span>
+        <p class="testimonial-text">
+          Our leadership team was functional but fragile. After the two-day intensive with
+          Sofia we had a shared language, real accountability, and a plan everyone believed in.
+        </p>
+        <div class="testimonial-author">
+          <div class="author-avatar">AP</div>
+          <div>
+            <div class="author-name">Alejandra Portillo</div>
+            <div class="author-title">Country Manager, Natura Cosméticos — Mexico</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WORK -->
+<section id="work">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-label">Featured work</span>
+      <h2 class="section-title">Some things I am proud of</h2>
+    </div>
+    <div class="work-grid">
+      <div class="work-card reveal">
+        <div class="work-card-visual">📕</div>
+        <div class="work-card-body">
+          <span class="work-tag">Book</span>
+          <div class="work-title">Lead From Here (2nd ed.)</div>
+          <p class="work-desc">A practical leadership guide for executives who lead in uncertainty. Used in three Central American business schools and praised as "the missing manual for the Latin American leader."</p>
+        </div>
+      </div>
+      <div class="work-card reveal reveal-delay-1">
+        <div class="work-card-visual">🎤</div>
+        <div class="work-card-body">
+          <span class="work-tag">Talk</span>
+          <div class="work-title">TEDx San Salvador: "The question your team is afraid to ask"</div>
+          <p class="work-desc">My 2023 TEDx talk on psychological safety and high-performance culture, now with over 180,000 views. Available in English and Spanish on YouTube.</p>
+        </div>
+      </div>
+      <div class="work-card reveal">
+        <div class="work-card-visual">🏢</div>
+        <div class="work-card-body">
+          <span class="work-tag">Program</span>
+          <div class="work-title">Leadership Accelerator, INCAE Business School</div>
+          <p class="work-desc">A 12-week coaching program I designed for INCAE's executive education division, delivered to cohorts of senior managers from across Central America since 2019.</p>
+        </div>
+      </div>
+      <div class="work-card reveal reveal-delay-1">
+        <div class="work-card-visual">🌱</div>
+        <div class="work-card-body">
+          <span class="work-tag">Initiative</span>
+          <div class="work-title">Mujeres que Lideran</div>
+          <p class="work-desc">A pro-bono coaching circle I run quarterly for women in their first executive roles in El Salvador. Over 60 women have gone through the program since 2020.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRESS -->
+<section id="press">
+  <div class="container">
+    <p class="press-label">As seen in</p>
+    <div class="press-logos">
+      <span class="press-logo">Forbes Centroamerica</span>
+      <span class="press-logo">El Economista</span>
+      <span class="press-logo">La Prensa Grafica</span>
+      <span class="press-logo">INCAE Business Review</span>
+      <span class="press-logo">CNN en Espanol</span>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-intro reveal">
+        <span class="section-label">Get in touch</span>
+        <h2 class="section-title">Let's start with a conversation</h2>
+        <p>
+          If you are a leader who wants to grow, a company looking for a facilitator,
+          or an event organizer looking for a keynote speaker, I would love to hear from you.
+        </p>
+        <p>
+          The best way to start is a 30-minute call. No pressure, no pitch. Just a
+          conversation to see if we are a good fit.
+        </p>
+        <div class="contact-links">
+          <a href="https://wa.me/50312345678" class="contact-item">
+            <span class="contact-icon">💬</span>
+            WhatsApp: +503 1234 5678
+          </a>
+          <a href="mailto:sofia@sofiareyes.com" class="contact-item">
+            <span class="contact-icon">✉️</span>
+            sofia@sofiareyes.com
+          </a>
+        </div>
+        <div class="social-links">
+          <a href="https://www.linkedin.com/in/sofiareyes" class="social-link" aria-label="LinkedIn">in</a>
+          <a href="https://x.com/sofiareyescoach" class="social-link" aria-label="X / Twitter">𝕏</a>
+          <a href="https://www.instagram.com/sofiareyescoach" class="social-link" aria-label="Instagram">ig</a>
+        </div>
+      </div>
+      <div class="reveal reveal-delay-2">
+        <div class="contact-cta-box">
+          <h3>Ready to work together?</h3>
+          <p>
+            Most of my clients come from referrals. If you found your way here, someone
+            probably thought highly enough of you to send you. That is already a good sign.
+          </p>
+          <a href="https://wa.me/50312345678" class="btn-accent">
+            Book a free 30-min call
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <span class="footer-logo">Sofia Reyes</span>
+  <ul class="footer-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#work">Work</a></li>
+    <li><a href="es.html">Español</a></li>
+  </ul>
+  <span class="footer-credit">
+    &copy; 2026 Sofia Reyes.
+    Built by <a href="https://everybodyknowsyou.com">everybodyknowsyou.com</a>
+  </span>
+</footer>
+
+<script>
+  // Scroll reveal
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); }
+    });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+  // Nav shadow on scroll
+  const nav = document.querySelector('nav');
+  window.addEventListener('scroll', () => {
+    nav.style.boxShadow = window.scrollY > 20 ? '0 2px 20px rgba(26,26,46,0.1)' : 'none';
+  }, { passive: true });
+</script>
+</body>
+</html>

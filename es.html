@@ -1,0 +1,977 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sofia Reyes — Coach de Liderazgo y Estratega de Negocios</title>
+  <meta name="description" content="Sofia Reyes ayuda a líderes senior y fundadores a construir equipos de alto rendimiento, tomar mejores decisiones bajo presión y hacer crecer empresas que perduran." />
+  <meta name="author" content="Sofia Reyes" />
+  <meta name="keywords" content="Sofia Reyes, coach de liderazgo, coach ejecutiva, estratega de negocios, El Salvador, Latinoamérica" />
+  <link rel="canonical" href="https://sofiareyes.com/es/" />
+  <link rel="alternate" hreflang="es" href="https://sofiareyes.com/es/" />
+  <link rel="alternate" hreflang="en" href="https://sofiareyes.com/" />
+  <link rel="alternate" hreflang="x-default" href="https://sofiareyes.com/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://sofiareyes.com/es/" />
+  <meta property="og:title" content="Sofia Reyes — Coach de Liderazgo y Estratega de Negocios" />
+  <meta property="og:description" content="Sofia Reyes ayuda a líderes senior y fundadores a construir equipos de alto rendimiento, tomar mejores decisiones bajo presión y hacer crecer empresas que perduran." />
+  <meta property="og:locale" content="es_SV" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Sofia Reyes — Coach de Liderazgo y Estratega de Negocios" />
+  <meta name="twitter:description" content="Sofia Reyes ayuda a líderes senior y fundadores a construir equipos de alto rendimiento, tomar mejores decisiones bajo presión y hacer crecer empresas que perduran." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Sofia Reyes",
+    "jobTitle": "Coach de Liderazgo y Estratega de Negocios",
+    "url": "https://sofiareyes.com",
+    "email": "sofia@sofiareyes.com",
+    "knowsAbout": ["Coaching de Liderazgo", "Desarrollo Ejecutivo", "Estrategia de Negocios", "Alto Rendimiento", "Cambio Organizacional"],
+    "sameAs": [
+      "https://www.linkedin.com/in/sofiareyes",
+      "https://x.com/sofiareyescoach",
+      "https://www.instagram.com/sofiareyescoach"
+    ]
+  }
+  </script>
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --ink: #1a1a2e;
+      --ink-light: #4a4a6a;
+      --cream: #faf9f6;
+      --sand: #f0ece3;
+      --accent: #c8864a;
+      --accent-light: #e8b07a;
+      --accent-pale: #fdf3ea;
+      --white: #ffffff;
+      --radius: 12px;
+      --shadow-sm: 0 2px 12px rgba(26,26,46,0.07);
+      --shadow-md: 0 8px 32px rgba(26,26,46,0.1);
+      --shadow-lg: 0 20px 60px rgba(26,26,46,0.13);
+      --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--cream);
+      color: var(--ink);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(250, 249, 246, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(200, 134, 74, 0.12);
+      transition: box-shadow var(--transition);
+    }
+
+    .nav-logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--ink);
+      text-decoration: none;
+      letter-spacing: -0.02em;
+    }
+
+    .nav-links { display: flex; gap: 36px; list-style: none; align-items: center; }
+
+    .nav-links a {
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: var(--ink-light);
+      text-decoration: none;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      transition: color var(--transition);
+    }
+
+    .nav-links a:hover { color: var(--accent); }
+
+    .nav-cta {
+      background: var(--accent) !important;
+      color: var(--white) !important;
+      padding: 10px 22px;
+      border-radius: 50px;
+      font-weight: 600 !important;
+      text-transform: none !important;
+      letter-spacing: 0 !important;
+    }
+
+    .nav-cta:hover { background: var(--ink) !important; }
+
+    .lang-switch {
+      font-size: 0.8rem;
+      color: var(--ink-light);
+      text-decoration: none;
+      border: 1px solid currentColor;
+      padding: 4px 12px;
+      border-radius: 50px;
+      transition: var(--transition);
+      text-transform: none !important;
+      letter-spacing: 0 !important;
+    }
+
+    .lang-switch:hover { color: var(--accent); border-color: var(--accent); }
+
+    #hero {
+      min-height: 100vh;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      padding-top: 80px;
+    }
+
+    .hero-left {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 80px 60px 80px 80px;
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 24px;
+    }
+
+    .hero-eyebrow::before {
+      content: '';
+      display: block;
+      width: 32px; height: 2px;
+      background: var(--accent);
+    }
+
+    .hero-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.8rem, 5vw, 4.2rem);
+      font-weight: 700;
+      line-height: 1.1;
+      letter-spacing: -0.03em;
+      color: var(--ink);
+      margin-bottom: 28px;
+    }
+
+    .hero-title em { font-style: italic; color: var(--accent); }
+
+    .hero-subtitle {
+      font-size: 1.15rem;
+      color: var(--ink-light);
+      max-width: 440px;
+      line-height: 1.75;
+      margin-bottom: 48px;
+    }
+
+    .hero-actions { display: flex; gap: 16px; flex-wrap: wrap; }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      background: var(--accent);
+      color: var(--white);
+      padding: 16px 32px;
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-decoration: none;
+      transition: var(--transition);
+      box-shadow: 0 4px 20px rgba(200, 134, 74, 0.35);
+    }
+
+    .btn-primary:hover {
+      background: var(--ink);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 30px rgba(26, 26, 46, 0.2);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      background: transparent;
+      color: var(--ink);
+      padding: 16px 32px;
+      border-radius: 50px;
+      font-weight: 500;
+      font-size: 0.95rem;
+      text-decoration: none;
+      border: 1.5px solid rgba(26,26,46,0.2);
+      transition: var(--transition);
+    }
+
+    .btn-secondary:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-2px); }
+
+    .hero-stats {
+      display: flex;
+      gap: 40px;
+      margin-top: 64px;
+      padding-top: 40px;
+      border-top: 1px solid rgba(26,26,46,0.1);
+    }
+
+    .stat-number {
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--accent);
+      line-height: 1;
+    }
+
+    .stat-label { font-size: 0.78rem; color: var(--ink-light); margin-top: 4px; text-transform: uppercase; letter-spacing: 0.06em; }
+
+    .hero-right {
+      background: var(--sand);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 28px;
+      padding: 80px 60px;
+    }
+
+    .portrait-placeholder {
+      width: 280px;
+      height: 340px;
+      background: linear-gradient(145deg, #e8ddd0 0%, #d4c4b0 100%);
+      border-radius: 140px 140px 80px 80px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .portrait-placeholder svg { width: 100px; height: 100px; opacity: 0.3; }
+
+    .portrait-tag {
+      position: absolute;
+      bottom: -20px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 10px 20px;
+      box-shadow: var(--shadow-md);
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--ink);
+      white-space: nowrap;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .portrait-tag::before {
+      content: '';
+      display: block;
+      width: 8px; height: 8px;
+      background: #4CAF50;
+      border-radius: 50%;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(76,175,80,0.4); }
+      50% { box-shadow: 0 0 0 6px rgba(76,175,80,0); }
+    }
+
+    .hero-badge {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 16px 22px;
+      box-shadow: var(--shadow-sm);
+      font-size: 0.85rem;
+      color: var(--ink);
+      font-weight: 500;
+      margin-top: 12px;
+    }
+
+    .badge-icon { font-size: 1.5rem; }
+
+    section { padding: 100px 40px; }
+
+    .container { max-width: 1100px; margin: 0 auto; }
+
+    .section-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 16px;
+    }
+
+    .section-label::before { content: ''; display: block; width: 24px; height: 2px; background: var(--accent); }
+
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2rem, 3.5vw, 2.8rem);
+      font-weight: 700;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      margin-bottom: 24px;
+    }
+
+    #about { background: var(--white); }
+
+    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+
+    .about-text p { color: var(--ink-light); margin-bottom: 20px; font-size: 1.05rem; }
+
+    .about-highlights { display: flex; flex-direction: column; gap: 20px; }
+
+    .highlight-card {
+      background: var(--cream);
+      border-radius: var(--radius);
+      padding: 28px;
+      border-left: 3px solid var(--accent);
+      transition: var(--transition);
+    }
+
+    .highlight-card:hover { transform: translateX(6px); box-shadow: var(--shadow-sm); }
+
+    .highlight-icon { font-size: 1.6rem; margin-bottom: 10px; }
+    .highlight-title { font-weight: 700; font-size: 1rem; color: var(--ink); margin-bottom: 6px; }
+    .highlight-desc { font-size: 0.9rem; color: var(--ink-light); line-height: 1.6; }
+
+    #services { background: var(--cream); }
+
+    .services-header { text-align: center; max-width: 600px; margin: 0 auto 64px; }
+    .services-header p { color: var(--ink-light); font-size: 1.05rem; }
+
+    .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+
+    .service-card {
+      background: var(--white);
+      border-radius: 20px;
+      padding: 40px 32px;
+      transition: var(--transition);
+      border: 1px solid rgba(26,26,46,0.06);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .service-card::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 3px;
+      background: var(--accent);
+      transform: scaleX(0);
+      transition: var(--transition);
+      transform-origin: left;
+    }
+
+    .service-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); }
+    .service-card:hover::after { transform: scaleX(1); }
+
+    .service-number {
+      font-family: 'Playfair Display', serif;
+      font-size: 3.5rem;
+      font-weight: 700;
+      color: var(--accent-pale);
+      line-height: 1;
+      margin-bottom: 16px;
+      letter-spacing: -0.04em;
+    }
+
+    .service-title { font-weight: 700; font-size: 1.15rem; color: var(--ink); margin-bottom: 14px; }
+    .service-desc { font-size: 0.92rem; color: var(--ink-light); line-height: 1.7; }
+
+    #testimonials { background: var(--ink); color: var(--cream); }
+    #testimonials .section-label { color: var(--accent-light); }
+    #testimonials .section-label::before { background: var(--accent-light); }
+    #testimonials .section-title { color: var(--cream); }
+
+    .testimonials-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-top: 56px; }
+
+    .testimonial-card {
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 20px;
+      padding: 36px 32px;
+      transition: var(--transition);
+    }
+
+    .testimonial-card:hover { background: rgba(255,255,255,0.1); transform: translateY(-4px); }
+
+    .quote-mark {
+      font-family: 'Playfair Display', serif;
+      font-size: 4rem;
+      line-height: 0.5;
+      color: var(--accent-light);
+      margin-bottom: 20px;
+      display: block;
+      opacity: 0.5;
+    }
+
+    .testimonial-text { font-size: 0.97rem; line-height: 1.8; color: rgba(250,249,246,0.82); font-style: italic; margin-bottom: 28px; }
+
+    .testimonial-author { display: flex; align-items: center; gap: 14px; }
+
+    .author-avatar {
+      width: 44px; height: 44px;
+      background: rgba(200, 134, 74, 0.25);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Playfair Display', serif;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--accent-light);
+      flex-shrink: 0;
+    }
+
+    .author-name { font-weight: 600; font-size: 0.9rem; color: var(--cream); }
+    .author-title { font-size: 0.78rem; color: rgba(250,249,246,0.5); margin-top: 2px; }
+
+    #work { background: var(--white); }
+
+    .work-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px; margin-top: 56px; }
+
+    .work-card {
+      background: var(--cream);
+      border-radius: 20px;
+      overflow: hidden;
+      border: 1px solid rgba(26,26,46,0.07);
+      transition: var(--transition);
+    }
+
+    .work-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-md); }
+
+    .work-card-visual {
+      height: 160px;
+      background: linear-gradient(135deg, var(--sand) 0%, #ddd0bc 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 3.5rem;
+    }
+
+    .work-card-body { padding: 28px 28px 32px; }
+
+    .work-tag {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-pale);
+      padding: 4px 12px;
+      border-radius: 50px;
+      margin-bottom: 14px;
+    }
+
+    .work-title { font-family: 'Playfair Display', serif; font-size: 1.25rem; font-weight: 700; color: var(--ink); margin-bottom: 10px; line-height: 1.3; }
+    .work-desc { font-size: 0.9rem; color: var(--ink-light); line-height: 1.7; }
+
+    #press { background: var(--sand); padding: 60px 40px; }
+
+    .press-label { text-align: center; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-light); margin-bottom: 36px; }
+
+    .press-logos { display: flex; justify-content: center; align-items: center; gap: 48px; flex-wrap: wrap; }
+
+    .press-logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--ink);
+      opacity: 0.4;
+      letter-spacing: -0.02em;
+      transition: var(--transition);
+      cursor: default;
+      user-select: none;
+    }
+
+    .press-logo:hover { opacity: 0.9; }
+
+    #contact { background: var(--cream); }
+
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; }
+
+    .contact-intro p { color: var(--ink-light); font-size: 1.05rem; margin-bottom: 16px; line-height: 1.75; }
+
+    .contact-links { display: flex; flex-direction: column; gap: 14px; margin-top: 36px; }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      text-decoration: none;
+      color: var(--ink);
+      padding: 18px 24px;
+      background: var(--white);
+      border-radius: var(--radius);
+      border: 1px solid rgba(26,26,46,0.08);
+      transition: var(--transition);
+      font-weight: 500;
+      font-size: 0.95rem;
+    }
+
+    .contact-item:hover { border-color: var(--accent); color: var(--accent); transform: translateX(6px); box-shadow: var(--shadow-sm); }
+
+    .contact-icon { font-size: 1.3rem; flex-shrink: 0; }
+
+    .social-links { display: flex; gap: 12px; margin-top: 28px; }
+
+    .social-link {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 44px; height: 44px;
+      background: var(--white);
+      border: 1px solid rgba(26,26,46,0.12);
+      border-radius: 50%;
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 700;
+      transition: var(--transition);
+      color: var(--ink-light);
+    }
+
+    .social-link:hover { background: var(--accent); border-color: var(--accent); color: var(--white); transform: translateY(-3px); }
+
+    .contact-cta-box { background: var(--ink); border-radius: 24px; padding: 48px 40px; color: var(--cream); }
+
+    .contact-cta-box h3 { font-family: 'Playfair Display', serif; font-size: 1.7rem; line-height: 1.3; margin-bottom: 16px; }
+
+    .contact-cta-box p { color: rgba(250,249,246,0.65); font-size: 0.95rem; margin-bottom: 32px; line-height: 1.75; }
+
+    .btn-accent {
+      display: inline-flex;
+      align-items: center;
+      background: var(--accent);
+      color: var(--white);
+      padding: 15px 30px;
+      border-radius: 50px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: var(--transition);
+      font-size: 0.95rem;
+    }
+
+    .btn-accent:hover { background: var(--accent-light); transform: translateY(-2px); }
+
+    footer {
+      background: var(--ink);
+      color: rgba(250,249,246,0.45);
+      padding: 36px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      border-top: 1px solid rgba(255,255,255,0.06);
+    }
+
+    .footer-logo { font-family: 'Playfair Display', serif; font-size: 1.1rem; font-weight: 700; color: var(--cream); }
+
+    .footer-links { display: flex; gap: 24px; list-style: none; }
+
+    .footer-links a { font-size: 0.82rem; color: rgba(250,249,246,0.45); text-decoration: none; transition: var(--transition); }
+
+    .footer-links a:hover { color: var(--cream); }
+
+    .footer-credit { font-size: 0.78rem; }
+    .footer-credit a { color: var(--accent-light); text-decoration: none; }
+
+    .reveal { opacity: 0; transform: translateY(28px); transition: opacity 0.7s ease, transform 0.7s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    .reveal-delay-1 { transition-delay: 0.12s; }
+    .reveal-delay-2 { transition-delay: 0.24s; }
+
+    @media (max-width: 900px) {
+      nav { padding: 16px 24px; }
+      .nav-links { display: none; }
+      #hero { grid-template-columns: 1fr; }
+      .hero-left { padding: 60px 24px 40px; }
+      .hero-right { min-height: 380px; padding: 48px 24px; }
+      section { padding: 70px 24px; }
+      #press { padding: 50px 24px; }
+      .about-grid, .contact-grid { grid-template-columns: 1fr; gap: 48px; }
+      .services-grid, .testimonials-grid { grid-template-columns: 1fr; }
+      .work-grid { grid-template-columns: 1fr; }
+      .hero-stats { gap: 24px; }
+      footer { flex-direction: column; text-align: center; }
+      .footer-links { justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="/es/" class="nav-logo">Sofia Reyes</a>
+  <ul class="nav-links">
+    <li><a href="#about">Sobre mí</a></li>
+    <li><a href="#services">Servicios</a></li>
+    <li><a href="#work">Proyectos</a></li>
+    <li><a href="#contact">Contacto</a></li>
+    <li><a href="../index.html" class="lang-switch">EN</a></li>
+    <li><a href="#contact" class="nav-cta">Agenda una llamada</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-left">
+    <span class="hero-eyebrow">Coach de Liderazgo</span>
+    <h1 class="hero-title">
+      Tú lideras personas.<br>
+      Yo te ayudo a <em>liderarlas bien.</em>
+    </h1>
+    <p class="hero-subtitle">
+      Sofia Reyes trabaja con líderes senior y fundadores en toda Latinoamérica para
+      construir equipos de alto rendimiento, tomar mejores decisiones bajo presión y
+      hacer crecer empresas que perduran.
+    </p>
+    <div class="hero-actions">
+      <a href="https://wa.me/50312345678" class="btn-primary">Agenda una llamada gratis</a>
+      <a href="#about" class="btn-secondary">Conocer más</a>
+    </div>
+    <div class="hero-stats">
+      <div>
+        <div class="stat-number">200+</div>
+        <div class="stat-label">Líderes acompañados</div>
+      </div>
+      <div>
+        <div class="stat-number">12</div>
+        <div class="stat-label">Años de experiencia</div>
+      </div>
+      <div>
+        <div class="stat-number">8</div>
+        <div class="stat-label">Países</div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="portrait-placeholder">
+      <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="40" cy="30" r="18" fill="#9a7a5a"/>
+        <path d="M8 76c0-17.7 14.3-32 32-32s32 14.3 32 32" fill="#9a7a5a"/>
+      </svg>
+      <div class="portrait-tag">Disponible para nuevos clientes</div>
+    </div>
+    <div class="hero-badge">
+      <span class="badge-icon">🎤</span>
+      <div>
+        <div style="font-size:0.82rem;font-weight:700;color:var(--ink)">Oradora TEDx</div>
+        <div style="font-size:0.75rem;color:var(--ink-light)">San Salvador, 2023</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE MÍ -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <span class="section-label">Sobre Sofia</span>
+        <h2 class="section-title">Claridad para el líder que tiene que encontrar el camino solo</h2>
+        <p>
+          Antes de convertirme en coach, pasé una década dentro de organizaciones,
+          observando cómo líderes inteligentes y bien intencionados cometían los mismos errores
+          dolorosos. No por falta de inteligencia, sino porque nadie les había enseñado a liderar
+          cuando las apuestas son reales y la sala está mirando.
+        </p>
+        <p>
+          Empecé a hacer coaching en 2012 tras completar mi certificación en Columbia University
+          y desde entonces he trabajado con fundadores, vicepresidentes y directores en
+          El Salvador, Guatemala, México y Colombia. Mis clientes suelen ser personas que ya son
+          buenas en lo que hacen y quieren volverse excepcionales.
+        </p>
+        <p>
+          Mi enfoque es directo y práctico. No estoy aquí para validarte. Estoy aquí para ayudarte
+          a ver lo que no puedes ver por ti mismo, decidir más rápido y liderar de una manera que
+          también haga mejores a las personas a tu alrededor.
+        </p>
+        <a href="#contact" class="btn-primary" style="margin-top:28px;">Trabajar conmigo</a>
+      </div>
+      <div class="about-highlights reveal reveal-delay-2">
+        <div class="highlight-card">
+          <div class="highlight-icon">🎓</div>
+          <div class="highlight-title">Universidad de Columbia</div>
+          <div class="highlight-desc">Certificación en Coaching Ejecutivo, con formación en psicología organizacional y 12 años de práctica aplicada.</div>
+        </div>
+        <div class="highlight-card">
+          <div class="highlight-icon">🌎</div>
+          <div class="highlight-title">Alcance regional</div>
+          <div class="highlight-desc">Clientes activos en El Salvador, Guatemala, México, Colombia, Costa Rica y Estados Unidos. Sesiones en español e inglés.</div>
+        </div>
+        <div class="highlight-card">
+          <div class="highlight-icon">📕</div>
+          <div class="highlight-title">"Lidera desde aquí" — 2021</div>
+          <div class="highlight-desc">Una guía práctica de liderazgo para ejecutivos que lideran en la incertidumbre, hoy en su segunda edición y usada en tres escuelas de negocios de Centroamérica.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICIOS -->
+<section id="services">
+  <div class="container">
+    <div class="services-header reveal">
+      <span class="section-label">Cómo trabajo</span>
+      <h2 class="section-title">Tres formas de trabajar juntos</h2>
+      <p>Cada proceso es personalizado, pero la mayoría de mis clientes encajan en uno de estos tres formatos.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="service-number">01</div>
+        <div class="service-title">Coaching Ejecutivo 1:1</div>
+        <div class="service-desc">
+          Un proceso de 6 meses con sesiones quincenales. Identificamos los comportamientos
+          y puntos ciegos que limitan tu liderazgo y construimos nuevos. Incluye acompañamiento
+          por WhatsApp entre sesiones y un plan de desarrollo personalizado.
+        </div>
+      </div>
+      <div class="service-card reveal reveal-delay-1">
+        <div class="service-number">02</div>
+        <div class="service-title">Intensivos de Alineación de Equipos</div>
+        <div class="service-desc">
+          Un retiro de 2 días o una serie de talleres facilitados para equipos directivos que
+          están bloqueados, desalineados o atravesando una transición mayor. Saco a la luz
+          lo que el equipo no puede decir en voz alta y construimos un camino compartido.
+        </div>
+      </div>
+      <div class="service-card reveal reveal-delay-2">
+        <div class="service-number">03</div>
+        <div class="service-title">Conferencias y Charlas</div>
+        <div class="service-desc">
+          Hablo sobre liderazgo, toma de decisiones bajo presión y construcción de equipos
+          que pueden manejar lo que viene. Disponible para congresos, eventos corporativos
+          y programas universitarios en español e inglés.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIOS -->
+<section id="testimonials">
+  <div class="container">
+    <div style="text-align:center;max-width:560px;margin:0 auto" class="reveal">
+      <span class="section-label">Lo que dicen mis clientes</span>
+      <h2 class="section-title">Las palabras de quienes hicieron el trabajo</h2>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card reveal">
+        <span class="quote-mark">"</span>
+        <p class="testimonial-text">
+          Antes de trabajar con Sofia yo era el cuello de botella de mi propia empresa y lo
+          sabía. Seis meses después, mi equipo dirige el negocio y yo dedico mi tiempo a lo
+          que solo yo puedo hacer. Cambió la forma en que pienso sobre mi rol.
+        </p>
+        <div class="testimonial-author">
+          <div class="author-avatar">MV</div>
+          <div>
+            <div class="author-name">Marcela Vargas</div>
+            <div class="author-title">CEO, Grupo Vargas — Guatemala</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal reveal-delay-1">
+        <span class="quote-mark">"</span>
+        <p class="testimonial-text">
+          Sofia tiene un don poco común: hace la pregunta que llevas meses evitando. Es
+          perspicaz, cálida y completamente honesta. La recomiendo a cada líder senior que conozco.
+        </p>
+        <div class="testimonial-author">
+          <div class="author-avatar">RL</div>
+          <div>
+            <div class="author-name">Ricardo Lazo</div>
+            <div class="author-title">VP Operaciones, Banco Cuscatlán — El Salvador</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal reveal-delay-2">
+        <span class="quote-mark">"</span>
+        <p class="testimonial-text">
+          Nuestro equipo directivo era funcional pero frágil. Después del intensivo de dos días
+          con Sofia teníamos un lenguaje común, responsabilidad real y un plan en el que todos
+          creíamos de verdad.
+        </p>
+        <div class="testimonial-author">
+          <div class="author-avatar">AP</div>
+          <div>
+            <div class="author-name">Alejandra Portillo</div>
+            <div class="author-title">Country Manager, Natura Cosméticos — México</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROYECTOS -->
+<section id="work">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-label">Proyectos destacados</span>
+      <h2 class="section-title">Algunas cosas de las que me siento orgullosa</h2>
+    </div>
+    <div class="work-grid">
+      <div class="work-card reveal">
+        <div class="work-card-visual">📕</div>
+        <div class="work-card-body">
+          <span class="work-tag">Libro</span>
+          <div class="work-title">Lidera desde aquí (2.a ed.)</div>
+          <p class="work-desc">Una guía práctica de liderazgo para ejecutivos que lideran en la incertidumbre. Usada en tres escuelas de negocios de Centroamérica y elogiada como "el manual que le faltaba al líder latinoamericano."</p>
+        </div>
+      </div>
+      <div class="work-card reveal reveal-delay-1">
+        <div class="work-card-visual">🎤</div>
+        <div class="work-card-body">
+          <span class="work-tag">Charla</span>
+          <div class="work-title">TEDx San Salvador: "La pregunta que tu equipo tiene miedo de hacer"</div>
+          <p class="work-desc">Mi charla TEDx de 2023 sobre seguridad psicológica y cultura de alto rendimiento, con más de 180.000 visualizaciones. Disponible en español e inglés en YouTube.</p>
+        </div>
+      </div>
+      <div class="work-card reveal">
+        <div class="work-card-visual">🏢</div>
+        <div class="work-card-body">
+          <span class="work-tag">Programa</span>
+          <div class="work-title">Acelerador de Liderazgo, INCAE Business School</div>
+          <p class="work-desc">Un programa de coaching de 12 semanas que diseñé para la división de educación ejecutiva del INCAE, impartido a grupos de directivos de toda Centroamérica desde 2019.</p>
+        </div>
+      </div>
+      <div class="work-card reveal reveal-delay-1">
+        <div class="work-card-visual">🌱</div>
+        <div class="work-card-body">
+          <span class="work-tag">Iniciativa</span>
+          <div class="work-title">Mujeres que Lideran</div>
+          <p class="work-desc">Un círculo de coaching pro bono que dirijo trimestralmente para mujeres en sus primeros cargos ejecutivos en El Salvador. Más de 60 mujeres han pasado por el programa desde 2020.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRENSA -->
+<section id="press">
+  <div class="container">
+    <p class="press-label">Apariciones en medios</p>
+    <div class="press-logos">
+      <span class="press-logo">Forbes Centroamérica</span>
+      <span class="press-logo">El Economista</span>
+      <span class="press-logo">La Prensa Gráfica</span>
+      <span class="press-logo">INCAE Business Review</span>
+      <span class="press-logo">CNN en Español</span>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contact">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-intro reveal">
+        <span class="section-label">Escríbeme</span>
+        <h2 class="section-title">Empecemos con una conversación</h2>
+        <p>
+          Si eres un líder que quiere crecer, una empresa que busca un facilitador o
+          un organizador de eventos que necesita un orador, me encantaría saber de ti.
+        </p>
+        <p>
+          La mejor forma de empezar es una llamada de 30 minutos. Sin presión, sin
+          propuesta de venta. Solo una conversación para ver si somos una buena combinación.
+        </p>
+        <div class="contact-links">
+          <a href="https://wa.me/50312345678" class="contact-item">
+            <span class="contact-icon">💬</span>
+            WhatsApp: +503 1234 5678
+          </a>
+          <a href="mailto:sofia@sofiareyes.com" class="contact-item">
+            <span class="contact-icon">✉️</span>
+            sofia@sofiareyes.com
+          </a>
+        </div>
+        <div class="social-links">
+          <a href="https://www.linkedin.com/in/sofiareyes" class="social-link" aria-label="LinkedIn">in</a>
+          <a href="https://x.com/sofiareyescoach" class="social-link" aria-label="X">𝕏</a>
+          <a href="https://www.instagram.com/sofiareyescoach" class="social-link" aria-label="Instagram">ig</a>
+        </div>
+      </div>
+      <div class="reveal reveal-delay-2">
+        <div class="contact-cta-box">
+          <h3>¿Listo para trabajar juntos?</h3>
+          <p>
+            La mayoría de mis clientes llegan por recomendación. Si encontraste este sitio,
+            alguien pensó lo suficientemente bien de ti como para enviarte aquí.
+            Eso ya es una buena señal.
+          </p>
+          <a href="https://wa.me/50312345678" class="btn-accent">
+            Agenda una llamada gratis de 30 min
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <span class="footer-logo">Sofia Reyes</span>
+  <ul class="footer-links">
+    <li><a href="#about">Sobre mí</a></li>
+    <li><a href="#services">Servicios</a></li>
+    <li><a href="#work">Proyectos</a></li>
+    <li><a href="../index.html">English</a></li>
+  </ul>
+  <span class="footer-credit">
+    &copy; 2026 Sofia Reyes.
+    Hecho por <a href="https://everybodyknowsyou.com">everybodyknowsyou.com</a>
+  </span>
+</footer>
+
+<script>
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); }
+    });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+  const nav = document.querySelector('nav');
+  window.addEventListener('scroll', () => {
+    nav.style.boxShadow = window.scrollY > 20 ? '0 2px 20px rgba(26,26,46,0.1)' : 'none';
+  }, { passive: true });
+</script>
+</body>
+</html>
